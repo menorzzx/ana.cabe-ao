@@ -1,0 +1,19 @@
+body {
+  padding: 0;
+  margin: 0;
+  overflow: hidden;
+  background: radial-gradient(circle at 30% 30%, #1a0b18 0%, #000 60%);
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+canvas#alx {
+  display: block;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+}
+
+/* pequenos ajustes para reduzir seleção acidental */
+* { -webkit-user-select: none; -ms-user-select: none; user-select: none; }
